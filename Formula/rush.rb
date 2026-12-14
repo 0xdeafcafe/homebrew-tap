@@ -8,7 +8,7 @@
 class Rush < Formula
   desc "Terminal app to run every coding agent you've got"
   homepage "https://github.com/0xdeafcafe/rush"
-  version "0.1.0-beta.47"
+  version "0.1.0-beta.48"
   license "MIT"
 
   # Apple silicon only.
@@ -16,7 +16,7 @@ class Rush < Formula
   depends_on :macos
 
   url "https://github.com/0xdeafcafe/rush/releases/download/v#{version}/rush-#{version}-aarch64-apple-darwin.tar.gz"
-  sha256 "a8d29b0bf0782477cad3dc00d342aa838891ce6fa47d0efcb16f5cabe0134c57"
+  sha256 "e928da7da1d97ebf4db994d8fb2dc51e4fc05fdf0f742a1ac18fcb84858724c1"
 
   def install
     bin.install "rush"
